@@ -728,39 +728,20 @@ textarea.input{min-height:74px;resize:vertical;line-height:1.55;}
 .filter-tag{font-size:12.5px;color:var(--green-bright);font-weight:600;}
 .filter-bar .link-btn{font-size:12.5px;}
 
-/* ===== 记账：常驻分组筛选条 + 分组折叠 ===== */
-.group-filter-bar{
-  display:flex;gap:7px;flex-wrap:wrap;
-  padding:2px 2px 10px;
+/* ===== 档案页：球场 / 陪练 二级切换 ===== */
+.archive-switch{
+  display:flex;gap:6px;margin:2px 0 12px;padding:4px;
+  border-radius:14px;background:rgba(127,160,94,.10);
+  border:1px solid rgba(127,160,94,.22);
 }
-.group-filter-bar .gf-btn{
-  font-size:12.5px;font-weight:600;line-height:1;
-  padding:8px 12px;border-radius:999px;cursor:pointer;
-  border:1px solid rgba(127,160,94,.35);
-  background:transparent;color:var(--muted);
-  transition:background .15s,color .15s,border-color .15s;
+.archive-switch button{
+  flex:1;font-size:13.5px;font-weight:600;line-height:1;
+  padding:10px;border:none;border-radius:10px;cursor:pointer;
+  background:transparent;color:var(--muted);transition:background .15s,color .15s;
 }
-.group-filter-bar .gf-btn:active{transform:scale(.97);}
-.group-filter-bar .gf-btn.on{
-  background:var(--green-bright);border-color:var(--green-bright);color:#1b2418;
-}
-.exp-group{margin-bottom:14px;}
-.exp-group .group-head{
-  display:flex;align-items:center;gap:8px;
-  padding:9px 12px;margin-bottom:7px;cursor:pointer;
-  border-radius:10px;
-  background:rgba(127,160,94,.10);
-  border:1px solid rgba(127,160,94,.18);
-  user-select:none;
-}
-.exp-group .group-caret{font-size:12px;color:var(--green-bright);width:12px;flex:none;}
-.exp-group .group-name{font-size:14px;font-weight:700;color:var(--text);}
-.exp-group .group-stat{margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:600;}
-.exp-group .group-body{display:flex;flex-direction:column;gap:10px;}
-.exp-group.collapsed .group-head{margin-bottom:0;}
-.exp-group .group-empty{
-  font-size:12.5px;color:var(--muted);text-align:center;
-  padding:14px;border:1px dashed rgba(127,160,94,.25);border-radius:10px;
+.archive-switch button.on{
+  background:var(--green-bright);color:#fff;
+  box-shadow:0 4px 12px rgba(127,160,94,.30);
 }
 
 /* ===== 学习页：训练记录月份筛选（右侧下拉） ===== */
