@@ -98,14 +98,30 @@
     </section>
 
     <section class="view" data-view="venues">
-      <div class="view-head">
-        <div class="view-title">
-          <h2>球场档案</h2>
-          <p class="sub" id="venueMeta">—</p>
-        </div>
-        <button class="btn-primary" data-act="add-venue">＋ 新增</button>
+      <div class="archive-switch" id="archiveSwitch">
+        <button type="button" data-archive="venue" class="on">📍 球场</button>
+        <button type="button" data-archive="partner">🤝 陪练</button>
       </div>
-      <div id="venueList" class="list"></div>
+      <div data-archive-view="venue">
+        <div class="view-head">
+          <div class="view-title">
+            <h2>球场档案</h2>
+            <p class="sub" id="venueMeta">—</p>
+          </div>
+          <button class="btn-primary" data-act="add-venue">＋ 新增</button>
+        </div>
+        <div id="venueList" class="list"></div>
+      </div>
+      <div data-archive-view="partner" style="display:none">
+        <div class="view-head">
+          <div class="view-title">
+            <h2>陪练档案</h2>
+            <p class="sub" id="partnerMeta">—</p>
+          </div>
+          <button class="btn-primary" data-act="add-partner">＋ 新增</button>
+        </div>
+        <div id="partnerList" class="list"></div>
+      </div>
     </section>
 
     <section class="view" data-view="report">
