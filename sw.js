@@ -1,5 +1,5 @@
 /* 🦀的网球手账 · Service Worker */
-const CACHE = 'crab-tennis-v22';
+const CACHE = 'crab-tennis-v23';
 const ASSETS = [
   './',
   './index.html',
